@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com https://static.cloudflareinsights.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://*.googleadservices.com https://*.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>개인정보 자동 가리기 — 주민번호·전화·계좌·카드번호 로컬 마스킹 | 모두닷</title>
+<meta name="description" content="주민등록번호·전화번호·이메일·계좌번호·사업자등록번호·신용카드번호를 텍스트에서 찾아 부분 가림·완전 가림으로 바꿔 주는 무료 도구. 서버 전송 없이 브라우저에서만 처리합니다.">
+<meta name="keywords" content="개인정보 가리기, 주민등록번호 가리기, 주민번호 마스킹, 개인정보 마스킹, 전화번호 가리기, 계좌번호 가리기, 카드번호 가리기, 텍스트 마스킹, 로컬 마스킹">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b2545">
+<meta name="author" content="모두닷">
+<link rel="canonical" href="https://doccheck.modudot.com/mask.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두닷">
+<meta property="og:title" content="개인정보 자동 가리기 — 주민번호·전화·계좌·카드번호 로컬 마스킹 | 모두닷">
+<meta property="og:description" content="주민등록번호·전화번호·이메일·계좌번호·사업자등록번호·신용카드번호를 텍스트에서 찾아 부분 가림·완전 가림으로 바꿔 주는 무료 도구. 서버 전송 없이 브라우저에서만 처리합니다.">
+<meta property="og:url" content="https://doccheck.modudot.com/mask.html">
+<meta property="og:image" content="https://doccheck.modudot.com/icon-512.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="개인정보 자동 가리기 — 주민번호·전화·계좌·카드번호 로컬 마스킹 | 모두닷">
+<meta name="twitter:description" content="주민등록번호·전화번호·이메일·계좌번호·사업자등록번호·신용카드번호를 텍스트에서 찾아 부분 가림·완전 가림으로 바꿔 주는 무료 도구. 서버 전송 없이 브라우저에서만 처리합니다.">
+<meta name="twitter:image" content="https://doccheck.modudot.com/icon-512.png">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css?v=13">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3354868182171200" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://doccheck.modudot.com/mask.html#app",
+        "name": "개인정보 자동 가리기 — 모두닷 계약·서류 점검",
+        "url": "https://doccheck.modudot.com/mask.html",
+        "description": "붙여넣은 텍스트나 .txt·.md·.csv 파일에서 주민등록번호·전화번호·이메일·계좌번호·사업자등록번호·신용카드번호를 찾아 부분 가림·완전 가림으로 바꾸고 복사·다운로드하는 무료 도구. 서버 전송 없이 브라우저에서만 동작합니다.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (웹 브라우저)",
+        "inLanguage": "ko-KR",
+        "browserRequirements": "JavaScript",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "isPartOf": {
+          "@id": "https://doccheck.modudot.com/#website"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://doccheck.modudot.com/#website",
+        "url": "https://doccheck.modudot.com/",
+        "name": "모두닷 계약·서류 점검",
+        "inLanguage": "ko-KR",
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://modudot.com/#organization",
+          "name": "모두닷",
+          "alternateName": [
+            "modudot",
+            "modudot.com"
+          ],
+          "url": "https://modudot.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "계약·서류 점검",
+            "item": "https://doccheck.modudot.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "개인정보 자동 가리기",
+            "item": "https://doccheck.modudot.com/mask.html"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "입력한 텍스트가 서버로 전송되거나 저장되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 붙여넣거나 불러온 텍스트는 이용자의 브라우저 안에서만 패턴을 찾아 가리며, 어떤 서버로도 전송하지 않습니다. localStorage·sessionStorage에도 저장하지 않아 페이지를 새로 고치면 입력한 내용은 사라집니다. 외부 요청은 광고(Google AdSense) 스크립트뿐입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "어떤 개인정보를 찾아 주나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "주민등록번호·외국인등록번호(900101-1234567, 공백 변형 포함), 휴대폰·일반 전화번호(010-1234-5678, 02-123-4567, 1588-1234), 이메일 주소, 계좌번호(하이픈이 있는 10~14자리), 사업자등록번호(123-45-67890), 신용카드번호(15·16자리, Luhn 검증 선택)를 찾습니다. 화면의 탐지 항목 체크박스로 유형별로 켜고 끌 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "탐지 결과가 완벽한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 규칙(정규식) 기반이라 모양이 다른 개인정보는 놓칠 수 있고, 계좌번호처럼 숫자 패턴은 다른 번호를 개인정보로 잘못 찾을 수도 있습니다. 마스킹된 결과를 복사·다운로드하기 전에 탐지 위치 미리보기와 원문을 꼭 비교해 주세요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "부분 가림과 완전 가림은 어떻게 다른가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "부분 가림은 형식을 알아볼 수 있을 만큼 일부만 남깁니다. 주민등록번호는 900101-*******, 휴대폰은 010-****-5678, 이메일은 앞 두 글자만 남긴 ho***@example.com, 계좌·카드는 끝 네 자리만 남깁니다. 완전 가림은 해당 부분을 ████████로 모두 바꿉니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+</script>
+</head>
+<body data-template="mask">
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://modudot.com/" aria-label="모두닷 홈">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <span class="brand-text">모두닷</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a class="pwa-install-btn" href="https://modudot.com/install" aria-label="앱 설치"><svg class="pwa-install-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span class="pwa-install-text">설치</span></a>
+      <details class="nav-tools">
+        <summary aria-controls="modudot-menu-life">전체 도구 <span class="nav-caret" aria-hidden="true">▾</span></summary>
+        <div class="nav-menu nav-menu-tools" id="modudot-menu-life">
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-life">
+            <span class="modudot-menu-title" id="modudot-cat-life">💰 생활·금융</span>
+            <a href="https://calculator.modudot.com/">생활·금융 계산기</a>
+            <a href="https://doccheck.modudot.com/" aria-current="page">계약·서류 점검</a>
+            <a href="https://exchange.modudot.com/">오늘 환율</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-doc">
+            <span class="modudot-menu-title" id="modudot-cat-doc">📁 문서·이미지</span>
+            <a href="https://imagetool.modudot.com/">이미지 편집기</a>
+            <a href="https://pdftool.modudot.com/">PDF 생성·편집기</a>
+            <a href="https://sheettool.modudot.com/">엑셀·CSV 변환기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-biz">
+            <span class="modudot-menu-title" id="modudot-cat-biz">💼 비즈니스</span>
+            <a href="https://qrtool.modudot.com/">QR 생성기</a>
+            <a href="https://seotool.modudot.com/">SEO·마케팅 도구</a>
+            <a href="https://networktool.modudot.com/">네트워크·보안 도구</a>
+          </div>
+        </div>
+      </details>
+      <a class="nav-link" href="./guide-jeonse-clauses.html">가이드</a>
+      <a class="nav-link" href="https://modudot.com/about">소개</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-toggle" id="navMoreToggle" aria-expanded="false" aria-haspopup="true" aria-controls="navMoreMenu" aria-label="메뉴 더 보기"><span aria-hidden="true">≡</span></button>
+        <div class="nav-menu nav-menu-more" id="navMoreMenu" hidden>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-pages">
+            <span class="modudot-menu-title" id="nav-more-pages">주요 페이지</span>
+            <a href="./index.html">계약·서류 점검 홈</a>
+            <a href="./registry.html">등기부등본 점검</a>
+            <a href="./jeonse-contract.html">전세·월세 계약서</a>
+            <a href="./employment-contract.html">근로계약서</a>
+            <a href="./loan-contract.html">대출 계약서(약정서)</a>
+            <a href="./freelance-contract.html">프리랜서·용역 계약서</a>
+            <a href="./mask.html">개인정보 자동 가리기</a>
+            <a href="./diff.html">계약서 수정본 비교</a>
+            <a href="./jeonse-safety.html">전세보증금 안전도</a>
+            <a href="./resume-check.html">이력서·자소서 검사</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-guides">
+            <span class="modudot-menu-title" id="nav-more-guides">가이드</span>
+            <a href="./guide-jeonse-clauses.html">전세 계약 특약 문구 10개</a>
+            <a href="./guide-registry-risk.html">등기부등본 위험 신호 판독</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-site">
+            <span class="modudot-menu-title" id="nav-more-site">모두닷</span>
+            <a href="https://modudot.com/about">소개</a>
+            <a href="./privacy.html">개인정보 처리방침</a>
+            <a href="./terms.html">이용약관</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">모두닷 계약·서류 점검</span>
+    <div class="trust-badge" role="note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 100% 브라우저 처리 — 입력한 텍스트 서버 전송 0</div>
+    <h1>개인정보를 붙여넣으면<br class="br-wide"> 브라우저에서 가려 줍니다</h1>
+    <p class="lead">주민등록번호·전화번호·이메일·계좌번호·사업자등록번호·신용카드번호 — 규칙 기반·기기 내 동작.</p>
+  </div>
+</section>
+
+<!-- Google AdSense Slot: 도구 상단 (제목 아래, 반응형 디스플레이) -->
+<div class="wrap"><div class="ad-slot" data-ad-slot="mask-top" aria-hidden="true"></div></div>
+
+<main id="main">
+  <section class="section tool-section" id="tool" aria-labelledby="tool-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <div>
+          <h2 id="tool-title">개인정보 자동 가리기</h2>
+          <p>텍스트나 .txt·.md·.csv 파일에서 개인정보 패턴을 찾아 부분 가림·완전 가림으로 바꾸고 복사·다운로드합니다.</p>
+        </div>
+        <span class="local-chip">서버 전송 없음 · 무료</span>
+      </div>
+
+      <div class="panel doc-panel mask-panel">
+        <div class="field-group">
+          <label for="mask-input">텍스트 붙여넣기</label>
+          <textarea id="mask-input" rows="9" placeholder="가릴 내용을 붙여넣으세요. 예: 주민등록번호 900101-1234567, 휴대폰 010-1234-5678, 이메일 hong@example.com" autocomplete="off" spellcheck="false"></textarea>
+        </div>
+        <div class="field-group">
+          <div class="diff-field-head">
+            <span class="field-label">파일 불러오기</span>
+            <label class="btn ghost tiny file-btn" for="mask-file">.txt · .md · .csv 불러오기</label>
+            <input class="sr-only" type="file" id="mask-file" accept=".txt,.md,.csv,text/plain,text/markdown,text/csv" aria-label="텍스트 파일 불러오기">
+          </div>
+          <p class="field-hint file-name" id="mask-file-name">파일은 이 브라우저 안에서만 읽으며 어디에도 전송하지 않습니다.</p>
+        </div>
+        <div class="field-group">
+          <span class="field-label">마스킹 방식</span>
+          <div class="seg-options" role="radiogroup" aria-label="마스킹 방식">
+            <label class="seg-item"><input type="radio" name="mask-mode" value="partial" checked><span>부분 가림</span></label>
+            <label class="seg-item"><input type="radio" name="mask-mode" value="full"><span>완전 가림</span></label>
+          </div>
+          <p class="field-hint">부분 가림: 010-****-5678 · 900101-******* / 완전 가림: ████████</p>
+        </div>
+        <div class="field-group">
+          <span class="field-label">탐지할 항목</span>
+          <div class="mask-type-grid">
+            <label class="check-row" for="type-rrn"><input type="checkbox" id="type-rrn" checked><span>주민등록번호 <small>외국인등록번호 포함 · 900101-1234567, 공백 변형</small></span></label>
+            <label class="check-row" for="type-phone"><input type="checkbox" id="type-phone" checked><span>휴대폰·일반 전화번호 <small>010-1234-5678, 02-123-4567, 1588-1234</small></span></label>
+            <label class="check-row" for="type-email"><input type="checkbox" id="type-email" checked><span>이메일 주소 <small>honggildong@example.com</small></span></label>
+            <label class="check-row" for="type-account"><input type="checkbox" id="type-account" checked><span>계좌번호 <small>하이픈이 있는 10~14자리 · 오탐 주의</small></span></label>
+            <label class="check-row" for="type-biz"><input type="checkbox" id="type-biz" checked><span>사업자등록번호 <small>123-45-67890 형식</small></span></label>
+            <label class="check-row" for="type-card"><input type="checkbox" id="type-card" checked><span>신용카드번호 <small>15·16자리 카드 모양 숫자</small></span></label>
+            <label class="check-row" for="type-card-luhn"><input type="checkbox" id="type-card-luhn" checked><span>신용카드 Luhn 검증 <small>끄면 Luhn 검사를 통과하지 못한 15·16자리 숫자도 카드로 가립니다.</small></span></label>
+          </div>
+          <p class="field-hint">계좌번호는 하이픈이 있는 10~14자리 숫자만 찾습니다. 다른 번호를 개인정보로 잘못 찾을 수 있으니 결과를 꼭 확인하세요.</p>
+        </div>
+        <div class="doc-actions">
+          <button type="button" class="btn primary" id="mask-run-btn">가리기</button>
+          <button type="button" class="btn ghost" id="mask-sample-btn">예시 채우기</button>
+          <button type="button" class="btn ghost" id="mask-clear-btn">지우기</button>
+        </div>
+        <ul class="doc-limits">
+          <li>규칙 기반 · 이미지/스캔 불가 · 복사한 텍스트만 가능</li>
+          <li>누락·오탐이 있을 수 있으니 공유 전 원문과 결과를 꼭 비교하세요</li>
+          <li>입력한 텍스트는 서버로 보내지 않으며 어디에도 저장하지 않습니다.</li>
+        </ul>
+        <p class="local-note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 입력한 텍스트는 어떤 서버로도 전송·저장되지 않습니다. 광고(Google AdSense) 스크립트 외 외부 요청을 하지 않습니다.</p>
+      </div>
+
+      <p class="empty-msg" id="empty-msg" hidden></p>
+
+      <section class="result-area" id="result" hidden aria-live="polite">
+        <div class="summary">
+          <div class="summary-foot">
+            <p class="summary-line" id="mask-summary-line"></p>
+            <button type="button" class="btn ghost tiny share-btn" data-share-tool="mask" hidden><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1"/></svg> 공유</button>
+          </div>
+          <div class="mask-type-chips" id="mask-type-chips"></div>
+        </div>
+        <div class="result-grid mask-grid">
+          <div class="highlight-panel">
+            <div class="highlight-head">
+              <h3>탐지 위치 미리보기</h3>
+              <p>표시 <b id="mask-hl-count">0</b>곳</p>
+            </div>
+            <div class="hl-legend mask-legend">
+              <span><i class="lg-rrn"></i>주민·외국인등록번호</span>
+              <span><i class="lg-phone"></i>전화번호</span>
+              <span><i class="lg-email"></i>이메일</span>
+              <span><i class="lg-account"></i>계좌번호</span>
+              <span><i class="lg-biz"></i>사업자등록번호</span>
+              <span><i class="lg-card"></i>신용카드번호</span>
+            </div>
+            <div class="doc-text" id="mask-preview"></div>
+          </div>
+          <div class="highlight-panel">
+            <div class="highlight-head">
+              <h3>마스킹 결과</h3>
+              <p>복사하거나 .txt로 내려받으세요</p>
+            </div>
+            <div class="doc-text mask-out" id="mask-output"></div>
+            <div class="mask-actions">
+              <button type="button" class="btn primary" id="mask-copy-btn">마스킹된 텍스트 복사</button>
+              <button type="button" class="btn ghost" id="mask-download-btn">.txt 다운로드</button>
+            </div>
+            <p class="copy-status" id="mask-copy-status" role="status"></p>
+          </div>
+          <div class="highlight-panel mask-detections-panel" id="mask-detections-panel" hidden>
+            <div class="highlight-head">
+              <h3>탐지 목록</h3>
+              <p>원문과 바뀐 값을 나란히 확인하세요</p>
+            </div>
+            <div class="table-wrap mask-table-wrap">
+              <table class="mini-table mask-table">
+                <thead><tr><th>#</th><th>유형</th><th>원문</th><th>가린 값</th></tr></thead>
+                <tbody id="mask-detections-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Google AdSense Slot: 결과·복사 버튼 아래 (본문 시작 전, 반응형 디스플레이) -->
+      <div class="ad-slot" data-ad-slot="mask-after-result" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="section content-section" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <nav class="tool-head-links" aria-label="다른 서류 점검">
+      <a href="./registry.html">등기부등본</a>
+      <a href="./jeonse-contract.html">전세·월세 계약서</a>
+      <a href="./employment-contract.html">근로계약서</a>
+      <a href="./loan-contract.html">대출 계약서(약정서)</a>
+      <a href="./freelance-contract.html">프리랜서·용역 계약서</a>
+      <a href="./mask.html" class="is-current">개인정보 가리기</a>
+      <a href="./diff.html">수정본 비교</a>
+      <a href="./jeonse-safety.html">전세 안전도</a>
+      <a href="./resume-check.html">이력서 검사</a>
+      </nav>
+      <div class="section-head">
+        <h2 id="guide-title">개인정보 자동 가리기 가이드</h2>
+        <p>기준일 2027-01-02 · 규칙 기반</p>
+      </div>
+      <article class="prose">
+<h2>개인정보 자동 가리기는 언제 쓰나요</h2>
+<p>계약서 초안을 중개사·상대방에게 보내기 전, 세무·급여 서류를 메신저로 주고받기 전, 이력서나 견적서를 공유하기 전에는 주민등록번호·전화번호·계좌번호·이메일 같은 개인정보가 그대로 남아 있는 경우가 많습니다. 이 도구는 붙여넣은 텍스트나 .txt·.md·.csv 파일에서 이런 패턴을 찾아 브라우저 안에서만 가려 주며, 결과를 클립보드로 복사하거나 .txt 파일로 내려받을 수 있습니다. 입력한 내용은 어떤 서버로도 보내지 않고 저장하지도 않습니다.</p>
+<h2>자동으로 찾는 개인정보 패턴 6종</h2>
+<ul>
+<li><strong>주민등록번호·외국인등록번호</strong>: 앞 6자리와 뒤 7자리(900101-1234567). 하이픈 앞뒤에 공백이 있는 형태(900101 - 1234567)와 하이픈 대신 공백만 있는 형태(900101 1234567)도 함께 찾습니다.</li>
+<li><strong>휴대폰·일반 전화번호</strong>: 010-1234-5678, 010-123-4567, 02-123-4567, 031-123-4567, 070·080 번호와 대표번호(1588-1234)를 찾습니다. 구분자는 하이픈·점·공백을 모두 허용합니다.</li>
+<li><strong>이메일 주소</strong>: honggildong@example.com처럼 아이디@도메인.최상위도메인 형태를 찾습니다.</li>
+<li><strong>계좌번호</strong>: 하이픈으로 나뉜 3~4묶음, 전체 10~14자리 숫자(110-123-456789, 3333-01-1234567 등)를 찾습니다. 은행마다 자리 수가 달라 숫자 모양이 비슷한 다른 번호를 잘못 찾을 수 있으니 결과를 꼭 확인하세요.</li>
+<li><strong>사업자등록번호</strong>: 123-45-67890처럼 하이픈이 있는 3-2-5 형식 10자리를 찾습니다.</li>
+<li><strong>신용카드번호</strong>: 15·16자리 카드 모양 숫자를 찾습니다. 기본으로 켜진 Luhn 검증을 통과한 번호만 카드로 보고, 검증에서 떨어진 숫자는 몇 건인지 알려 줍니다.</li>
+</ul>
+<h2>부분 가림과 완전 가림</h2>
+<p>부분 가림은 번호의 형식과 끝자리를 남겨 같은 서류인지 확인할 수 있게 합니다. 주민등록번호는 <code>900101-*******</code>, 휴대폰은 <code>010-****-5678</code>, 일반 전화는 <code>02-***-4567</code>, 이메일은 앞 두 글자만 남긴 <code>ho***@example.com</code>, 계좌번호·신용카드번호는 끝 네 자리만 남기고 나머지를 <code>*</code>로 바꿉니다. 사업자등록번호는 앞 세 자리(<code>123-**-*****</code>)만 남깁니다. 완전 가림은 탐지한 부분을 <code>████████</code>로 통째로 바꿔 어떤 단서도 남기지 않습니다. 화면 위쪽의 마스킹 방식에서 둘 중 하나를 고르면 됩니다.</p>
+<h2>안전하게 쓰는 순서</h2>
+<ul>
+<li>가릴 텍스트를 붙여넣거나 .txt·.md·.csv 파일을 불러옵니다. 이미지·스캔한 PDF는 글자를 읽지 못합니다.</li>
+<li>탐지할 항목과 마스킹 방식을 고르고 가리기를 누릅니다.</li>
+<li>탐지 위치 미리보기에서 표시된 곳을 보고, 탐지 목록에서 원문과 바뀐 값을 나란히 확인합니다.</li>
+<li>마스킹된 텍스트 복사 또는 .txt 다운로드로 결과를 가져다 씁니다.</li>
+<li>빠진 개인정보가 없는지 원문과 한 번 더 비교한 뒤 공유합니다.</li>
+</ul>
+<h2>이 도구가 하지 않는 것</h2>
+<ul>
+<li>이미지·스캔본(PDF 사진, 캡처)의 글자는 읽지 못하고, 복사·입력한 텍스트만 가립니다.</li>
+<li>규칙(정규식) 기반이라 이름·주소·생년월일처럼 모양이 일정하지 않은 정보는 찾지 않으며, 패턴이 다른 개인정보를 놓칠 수 있습니다.</li>
+<li>계좌번호처럼 숫자 모양이 겹치는 항목은 오탐이 있을 수 있으므로 결과를 사람이 확인해야 합니다.</li>
+<li>입력한 텍스트를 서버로 전송하거나 저장하지 않으며, AI·외부 API를 쓰지 않습니다.</li>
+</ul>
+<div class="disclaimer-box"><strong>면책 안내</strong>이 도구는 붙여넣은 텍스트에서 규칙으로 일치하는 개인정보 패턴을 찾아 가려 주는 참고 도구입니다. 마스킹 결과가 모든 개인정보를 가렸다고 보장하지 않으니 외부에 공유하기 전에 원문과 결과를 직접 확인하세요.</div>
+<p class="basis-line">기준일 2027-01-02 · 패턴은 한국 실생활에서 쓰이는 대표 형식을 기준으로 정리했습니다.</p>
+<ul class="source-list">
+<li><a href="https://www.law.go.kr/법령/개인정보보호법" target="_blank" rel="noopener noreferrer">개인정보 보호법 — 국가법령정보센터</a></li>
+<li><a href="https://www.pipc.go.kr/" target="_blank" rel="noopener noreferrer">개인정보보호위원회 — 개인정보 보호 안내</a></li>
+<li><a href="https://www.kisa.or.kr/" target="_blank" rel="noopener noreferrer">한국인터넷진흥원(KISA) — 개인정보 보호 자료</a></li>
+</ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section content-section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <p>개인정보 처리와 탐지 방식에 대해 자주 묻는 질문입니다.</p>
+      </div>
+      <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>입력한 텍스트가 서버로 전송되거나 저장되나요?</summary>
+            <div class="faq-a"><p>아니요. 붙여넣거나 불러온 텍스트는 이용자의 브라우저 안에서만 패턴을 찾아 가리며, 어떤 서버로도 전송하지 않습니다. localStorage·sessionStorage에도 저장하지 않아 페이지를 새로 고치면 입력한 내용은 사라집니다. 외부 요청은 광고(Google AdSense) 스크립트뿐입니다.</p></div>
+          </details>
+          <details class="faq-item" open>
+            <summary>어떤 개인정보를 찾아 주나요?</summary>
+            <div class="faq-a"><p>주민등록번호·외국인등록번호(900101-1234567, 공백 변형 포함), 휴대폰·일반 전화번호(010-1234-5678, 02-123-4567, 1588-1234), 이메일 주소, 계좌번호(하이픈이 있는 10~14자리), 사업자등록번호(123-45-67890), 신용카드번호(15·16자리, Luhn 검증 선택)를 찾습니다. 화면의 탐지 항목 체크박스로 유형별로 켜고 끌 수 있습니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>탐지 결과가 완벽한가요?</summary>
+            <div class="faq-a"><p>아니요. 규칙(정규식) 기반이라 모양이 다른 개인정보는 놓칠 수 있고, 계좌번호처럼 숫자 패턴은 다른 번호를 개인정보로 잘못 찾을 수도 있습니다. 마스킹된 결과를 복사·다운로드하기 전에 탐지 위치 미리보기와 원문을 꼭 비교해 주세요.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>부분 가림과 완전 가림은 어떻게 다른가요?</summary>
+            <div class="faq-a"><p>부분 가림은 형식을 알아볼 수 있을 만큼 일부만 남깁니다. 주민등록번호는 900101-*******, 휴대폰은 010-****-5678, 이메일은 앞 두 글자만 남긴 ho***@example.com, 계좌·카드는 끝 네 자리만 남깁니다. 완전 가림은 해당 부분을 ████████로 모두 바꿉니다.</p></div>
+          </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section content-section" id="related" aria-labelledby="related-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="related-title">함께 쓰면 좋은 도구</h2>
+        <p>개인정보를 가린 뒤 계약서 비교·점검까지 이어서 확인하세요.</p>
+      </div>
+      <div class="related-grid">
+        <a class="related-card" href="./diff.html">
+          <strong>계약서 수정본 비교기 (Diff)</strong>
+          <span class="rc-desc">초안과 수정본에서 바뀐 문장과 금액·날짜를 빨강·초록으로 표시하고 숫자 변경은 따로 모아 보여 줍니다.</span>
+          <span class="rc-go">수정본 비교하기 →</span>
+        </a>
+        <a class="related-card" href="./jeonse-contract.html">
+          <strong>전세·월세 계약서 점검</strong>
+          <span class="rc-desc">전세 계약서 본문과 특약에서 빠진 필수 조항과 위험 문구를 찾아 줍니다.</span>
+          <span class="rc-go">계약서 점검하기 →</span>
+        </a>
+        <a class="related-card" href="./registry.html">
+          <strong>등기부등본 갑구·을구 점검</strong>
+          <span class="rc-desc">소유자·근저당·압류·가등기·신탁과 선순위 채권 대비 보증금 비율을 확인합니다.</span>
+          <span class="rc-go">등기부등본 점검하기 →</span>
+        </a>
+        <a class="related-card" href="./guide-jeonse-clauses.html">
+          <strong>전세 계약 특약 문구 10개</strong>
+          <span class="rc-desc">근저당 말소·확정일자·보증금 반환 등 바로 복사해 넣는 특약 문구와 체크리스트.</span>
+          <span class="rc-go">특약 문구 복사하기 →</span>
+        </a>
+        <a class="related-card" href="./employment-contract.html">
+          <strong>근로계약서 점검</strong>
+          <span class="rc-desc">근로기준법 제17조 필수 기재 사항과 불리할 수 있는 문구를 짚어 줍니다.</span>
+          <span class="rc-go">근로계약서 점검하기 →</span>
+        </a>
+        <a class="related-card" href="./freelance-contract.html">
+          <strong>프리랜서·용역 계약서 점검</strong>
+          <span class="rc-desc">대금 지급 시기·저작권 귀속·수정 횟수·해지 조건을 확인합니다.</span>
+          <span class="rc-go">프리랜서 계약서 점검하기 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <div><strong>모두닷</strong><small>생활에 필요한 작은 도구들</small></div>
+    </div>
+    <nav class="footer-links" aria-label="정책 및 안내">
+      <a href="https://modudot.com/">모두닷 홈</a>
+      <a href="./index.html">계약·서류 점검</a>
+      <a href="./about.html">사이트 소개</a>
+      <a href="./privacy.html">개인정보 처리방침</a>
+      <a href="./terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2027 모두닷. 모든 도구는 무료로 제공됩니다.</span>
+    <span>문의 <a href="mailto:contact@modudot.com">contact@modudot.com</a></span>
+    <span>붙여넣은 서류는 서버로 전송되지 않고 브라우저 안에서만 점검합니다.</span>
+  </div>
+</footer>
+
+<script src="./mask.js?v=13" defer></script>
+<script src="./share.js?v=13" defer></script>
+<script src="./pwa.js?v=13" defer></script>
+</body>
+</html>

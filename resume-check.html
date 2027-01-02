@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com https://static.cloudflareinsights.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://*.googleadservices.com https://*.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>이력서·자소서 실수 &amp; 민감정보 검사기 — 이전 회사명·사내 IP·주민번호·글자수 점검 | 모두닷</title>
+<meta name="description" content="이력서·경력기술서·자소서를 붙여넣으면 이전 회사명 잔존, 지원 회사명 불일치, 사내 IP·내부 도메인·주민등록번호·계좌·연락처 노출, 반복 단어·공백·문장부호 실수와 글자수(공백 포함·제외)를 서버 전송 없이 브라우저에서 점검합니다.">
+<meta name="keywords" content="이력서 검사, 자소서 검사, 이력서 오타, 자기소개서 글자수, 글자수 세기, 민감정보 검사, 주민등록번호 노출, 사내 IP, 내부 도메인, 이전 회사명, 회사명 불일치, 이력서 실수">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b2545">
+<meta name="author" content="모두닷">
+<link rel="canonical" href="https://doccheck.modudot.com/resume-check.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두닷">
+<meta property="og:title" content="이력서·자소서 실수 &amp; 민감정보 검사기 — 이전 회사명·사내 IP·주민번호·글자수 점검 | 모두닷">
+<meta property="og:description" content="이력서·경력기술서·자소서를 붙여넣으면 이전 회사명 잔존, 지원 회사명 불일치, 사내 IP·내부 도메인·주민등록번호·계좌·연락처 노출, 반복 단어·공백·문장부호 실수와 글자수(공백 포함·제외)를 서버 전송 없이 브라우저에서 점검합니다.">
+<meta property="og:url" content="https://doccheck.modudot.com/resume-check.html">
+<meta property="og:image" content="https://doccheck.modudot.com/icon-512.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="이력서·자소서 실수 &amp; 민감정보 검사기 — 이전 회사명·사내 IP·주민번호·글자수 점검 | 모두닷">
+<meta name="twitter:description" content="이력서·경력기술서·자소서를 붙여넣으면 이전 회사명 잔존, 지원 회사명 불일치, 사내 IP·내부 도메인·주민등록번호·계좌·연락처 노출, 반복 단어·공백·문장부호 실수와 글자수(공백 포함·제외)를 서버 전송 없이 브라우저에서 점검합니다.">
+<meta name="twitter:image" content="https://doccheck.modudot.com/icon-512.png">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css?v=13">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3354868182171200" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://doccheck.modudot.com/resume-check.html#app",
+      "name": "이력서·자소서 실수 & 민감정보 검사기 — 모두닷 계약·서류 점검",
+      "url": "https://doccheck.modudot.com/resume-check.html",
+      "description": "이력서·경력기술서·자소서 텍스트에서 이전 회사명 잔존과 다른 회사명 혼입, 사내 IP·내부 도메인·주민등록번호·계좌·연락처 노출, 반복 단어·공백·문장부호 실수, 글자수(공백 포함·제외)를 브라우저 로컬에서 점검하는 무료 도구.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (웹 브라우저)",
+      "inLanguage": "ko-KR",
+      "browserRequirements": "JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "isPartOf": {
+        "@id": "https://doccheck.modudot.com/#website"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://doccheck.modudot.com/#website",
+      "url": "https://doccheck.modudot.com/",
+      "name": "모두닷 계약·서류 점검",
+      "inLanguage": "ko-KR",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://modudot.com/#organization",
+        "name": "모두닷",
+        "alternateName": ["modudot", "modudot.com"],
+        "url": "https://modudot.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "계약·서류 점검",
+          "item": "https://doccheck.modudot.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "이력서·자소서 실수 & 민감정보 검사기",
+          "item": "https://doccheck.modudot.com/resume-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "입력한 이력서 내용이 서버로 전송되거나 저장되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 붙여넣거나 불러온 텍스트는 이용자의 브라우저 안에서만 규칙으로 검사하며 어떤 서버로도 전송하지 않습니다. localStorage·sessionStorage에도 저장하지 않아 페이지를 새로 고치면 입력한 내용은 사라집니다. 외부 요청은 광고(Google AdSense) 스크립트뿐입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "어떤 민감정보를 찾아 주나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "주민등록번호(주민등록번호·외국인등록번호 형식), 사내 IP(10.x·172.16~31.x·192.168.x 사설 IP 대역), 내부 도메인·사내 URL(.local·.internal·.corp·intranet·erp·groupware·sso 등과 내부 공유 경로), 계좌번호(하이픈이 있는 10~14자리), 연락처(휴대폰·일반 전화번호·이메일)를 찾습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "이전 회사명 잔존과 다른 회사명 혼입은 어떻게 판단하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "(주)·㈜·주식회사·Inc.·Corp. 같은 법인 표기와 ○○그룹·○○은행·○○증권 등 상호 패턴으로 회사명 후보를 찾고, 입력한 지원 회사명·이전 회사명 목록과 비교합니다. 규칙 기반이라 법인 표기가 없는 회사명은 놓칠 수 있고, 은행·보험 이름처럼 회사가 아닌 표현을 후보로 잡을 수도 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "검사 결과가 완벽한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 규칙(정규식) 기반이라 모양이 다른 민감정보나 회사명은 놓칠 수 있고, 계좌번호·전화번호처럼 숫자 모양이 겹치는 항목은 다른 번호를 잘못 찾을 수 있습니다. 맞춤법을 전부 교정하는 도구도 아닙니다. 제출 전에 표시된 미리보기와 원문을 직접 비교해 주세요."
+            }
+          }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body data-template="resume-check">
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://modudot.com/" aria-label="모두닷 홈">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <span class="brand-text">모두닷</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a class="pwa-install-btn" href="https://modudot.com/install" aria-label="앱 설치"><svg class="pwa-install-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span class="pwa-install-text">설치</span></a>
+      <details class="nav-tools">
+        <summary aria-controls="modudot-menu-life">전체 도구 <span class="nav-caret" aria-hidden="true">▾</span></summary>
+        <div class="nav-menu nav-menu-tools" id="modudot-menu-life">
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-life">
+            <span class="modudot-menu-title" id="modudot-cat-life">💰 생활·금융</span>
+            <a href="https://calculator.modudot.com/">생활·금융 계산기</a>
+            <a href="https://doccheck.modudot.com/" aria-current="page">계약·서류 점검</a>
+            <a href="https://exchange.modudot.com/">오늘 환율</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-doc">
+            <span class="modudot-menu-title" id="modudot-cat-doc">📁 문서·이미지</span>
+            <a href="https://imagetool.modudot.com/">이미지 편집기</a>
+            <a href="https://pdftool.modudot.com/">PDF 생성·편집기</a>
+            <a href="https://sheettool.modudot.com/">엑셀·CSV 변환기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-biz">
+            <span class="modudot-menu-title" id="modudot-cat-biz">💼 비즈니스</span>
+            <a href="https://qrtool.modudot.com/">QR 생성기</a>
+            <a href="https://seotool.modudot.com/">SEO·마케팅 도구</a>
+            <a href="https://networktool.modudot.com/">네트워크·보안 도구</a>
+          </div>
+        </div>
+      </details>
+      <a class="nav-link" href="./guide-jeonse-clauses.html">가이드</a>
+      <a class="nav-link" href="https://modudot.com/about">소개</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-toggle" id="navMoreToggle" aria-expanded="false" aria-haspopup="true" aria-controls="navMoreMenu" aria-label="메뉴 더 보기"><span aria-hidden="true">≡</span></button>
+        <div class="nav-menu nav-menu-more" id="navMoreMenu" hidden>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-pages">
+            <span class="modudot-menu-title" id="nav-more-pages">주요 페이지</span>
+            <a href="./index.html">계약·서류 점검 홈</a>
+            <a href="./registry.html">등기부등본 점검</a>
+            <a href="./jeonse-contract.html">전세·월세 계약서</a>
+            <a href="./employment-contract.html">근로계약서</a>
+            <a href="./loan-contract.html">대출 계약서(약정서)</a>
+            <a href="./freelance-contract.html">프리랜서·용역 계약서</a>
+            <a href="./mask.html">개인정보 자동 가리기</a>
+            <a href="./diff.html">계약서 수정본 비교</a>
+            <a href="./jeonse-safety.html">전세보증금 안전도</a>
+            <a href="./resume-check.html">이력서·자소서 검사</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-guides">
+            <span class="modudot-menu-title" id="nav-more-guides">가이드</span>
+            <a href="./guide-jeonse-clauses.html">전세 계약 특약 문구 10개</a>
+            <a href="./guide-registry-risk.html">등기부등본 위험 신호 판독</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-site">
+            <span class="modudot-menu-title" id="nav-more-site">모두닷</span>
+            <a href="https://modudot.com/about">소개</a>
+            <a href="./privacy.html">개인정보 처리방침</a>
+            <a href="./terms.html">이용약관</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">모두닷 계약·서류 점검</span>
+    <div class="trust-badge" role="note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 100% 브라우저 처리 — 붙여넣은 이력서 서버 전송 0</div>
+    <h1>이력서·자소서, 내보내기 전에<br class="br-wide"> 실수와 민감정보를 먼저 잡아 줍니다</h1>
+    <p class="lead">이전 회사명 잔존·지원 회사명 불일치·사내 IP·주민번호·계좌·연락처 노출·반복 단어·문장부호 실수·글자수까지 — 규칙 기반·기기 내 동작.</p>
+  </div>
+</section>
+
+<!-- Google AdSense Slot: 도구 상단 (제목 아래, 반응형 디스플레이) -->
+<div class="wrap"><div class="ad-slot" data-ad-slot="resume-check-top" aria-hidden="true"></div></div>
+
+<main id="main">
+  <section class="section tool-section" id="tool" aria-labelledby="tool-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <div>
+          <h2 id="tool-title">이력서·자소서 실수 &amp; 민감정보 검사기</h2>
+          <p>이력서·경력기술서·자기소개서 텍스트를 붙여넣으면 회사명, 민감정보, 문장·표기 실수와 글자수를 한 번에 점검합니다.</p>
+        </div>
+        <span class="local-chip">서버 전송 없음 · 무료</span>
+      </div>
+
+      <div class="panel doc-panel rc-panel">
+        <div class="field-group">
+          <div class="diff-field-head">
+            <label for="resume-input">이력서·자소서 텍스트 붙여넣기</label>
+            <label class="btn ghost tiny file-btn" for="resume-file">.txt · .md 불러오기</label>
+            <input class="sr-only" type="file" id="resume-file" accept=".txt,.md,text/plain,text/markdown" aria-label="이력서 텍스트 파일 불러오기">
+          </div>
+          <textarea id="resume-input" rows="10" placeholder="검사할 이력서·경력기술서·자기소개서를 붙여넣으세요. 예: (주)가나다시스템에서 보안관제를 담당하며 10.20.30.15 서버를 운영했습니다." autocomplete="off" spellcheck="false"></textarea>
+          <p class="field-hint file-name" id="resume-file-name">파일은 이 브라우저 안에서만 읽으며 어디에도 전송하지 않습니다.</p>
+        </div>
+        <div class="rc-company-grid">
+          <div class="field-group">
+            <label for="target-company">지원 회사명 <span class="req">선택</span></label>
+            <input type="text" id="target-company" autocomplete="off" placeholder="예: 한빛시큐리티">
+            <p class="field-hint">본문에 지원 회사명이 있는지, 다른 회사명이 섞였는지 비교합니다.</p>
+          </div>
+          <div class="field-group">
+            <label for="prev-companies">이전 회사명 목록 <span class="req">선택</span></label>
+            <textarea id="prev-companies" rows="2" placeholder="쉼표나 줄바꿈으로 구분 · 예: (주)가나다시스템, 예시정보통신(주)" autocomplete="off" spellcheck="false"></textarea>
+            <p class="field-hint">이전 회사명이 본문에 남아 있는지 찾아 줍니다.</p>
+          </div>
+        </div>
+        <div class="doc-actions">
+          <button type="button" class="btn primary" id="rc-run-btn">검사하기</button>
+          <button type="button" class="btn ghost" id="rc-sample-btn">예시 채우기</button>
+          <button type="button" class="btn ghost" id="rc-clear-btn">지우기</button>
+        </div>
+        <ul class="doc-limits">
+          <li>규칙 기반 · 이미지/스캔 불가 · 복사한 텍스트만 가능</li>
+          <li>오탐·누락이 있을 수 있으니 제출 전 원문을 직접 확인하세요</li>
+          <li>입력한 텍스트는 서버로 보내지 않으며 어디에도 저장하지 않습니다.</li>
+        </ul>
+        <p class="local-note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 입력한 이력서·자소서는 어떤 서버로도 전송·저장되지 않습니다. 광고(Google AdSense) 스크립트 외 외부 요청을 하지 않습니다.</p>
+      </div>
+
+      <p class="empty-msg" id="empty-msg" hidden></p>
+
+      <section class="result-area" id="result" hidden aria-live="polite">
+        <div class="summary">
+          <div class="summary-chips">
+            <div class="sum-chip sum-missing"><span class="dot"></span>민감정보 <b id="rc-count-sensitive">0</b><span class="sum-unit">곳</span></div>
+            <div class="sum-chip sum-risk"><span class="dot"></span>회사명 확인 <b id="rc-count-company">0</b><span class="sum-unit">건</span></div>
+            <div class="sum-chip sum-check"><span class="dot"></span>문장·표기 <b id="rc-count-style">0</b><span class="sum-unit">건</span></div>
+          </div>
+          <div class="summary-foot">
+            <p class="summary-line" id="rc-summary-line"></p>
+            <button type="button" class="btn ghost tiny share-btn" data-share-tool="resume-check" hidden><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1"/></svg> 공유</button>
+          </div>
+        </div>
+
+        <div class="highlight-panel" style="margin-top:14px">
+          <div class="highlight-head">
+            <h3>글자수 요약</h3>
+            <p>공백 포함 · 공백 제외 · 단어 · 문장</p>
+          </div>
+          <div class="rc-count-grid">
+            <div class="rc-count"><span>공백 포함</span><b id="rc-count-with">0자</b></div>
+            <div class="rc-count"><span>공백 제외</span><b id="rc-count-without">0자</b></div>
+            <div class="rc-count"><span>단어 수</span><b id="rc-count-words">0개</b></div>
+            <div class="rc-count"><span>문장 수</span><b id="rc-count-sentences">0개</b></div>
+          </div>
+        </div>
+
+        <div class="rc-grid">
+          <div class="highlight-panel">
+            <div class="highlight-head">
+              <h3>회사명 점검</h3>
+              <p>이전 회사명 잔존 · 지원 회사명 불일치</p>
+            </div>
+            <ul class="rc-item-list" id="rc-company-list"></ul>
+          </div>
+
+          <div class="highlight-panel">
+            <div class="highlight-head">
+              <h3>민감정보 노출</h3>
+              <p>사내 IP · 내부 도메인 · 주민번호 · 계좌 · 연락처</p>
+            </div>
+            <ul class="rc-item-list" id="rc-sensitive-list"></ul>
+          </div>
+
+          <div class="highlight-panel">
+            <div class="highlight-head">
+              <h3>문장·공백·문장부호</h3>
+              <p>기계적으로 확인할 수 있는 실수</p>
+            </div>
+            <ul class="rc-item-list" id="rc-style-list"></ul>
+          </div>
+
+          <div class="highlight-panel">
+            <div class="highlight-head">
+              <h3>반복 단어</h3>
+              <p>3회 이상 반복된 단어 (참고)</p>
+            </div>
+            <ul class="rc-item-list" id="rc-repeat-list"></ul>
+          </div>
+
+          <div class="highlight-panel rc-full">
+            <div class="highlight-head">
+              <h3>표시된 미리보기</h3>
+              <p>표시 <b id="rc-hl-count">0</b>곳</p>
+            </div>
+            <div class="rc-legend">
+              <span><i class="lg-rrn"></i>주민등록번호</span>
+              <span><i class="lg-ip"></i>사내 IP·내부 URL</span>
+              <span><i class="lg-account"></i>계좌번호</span>
+              <span><i class="lg-company"></i>이전·다른 회사명</span>
+              <span><i class="lg-target"></i>지원 회사명</span>
+            </div>
+            <div class="doc-text rc-preview" id="rc-preview"></div>
+          </div>
+        </div>
+
+        <div class="rc-actions">
+          <button type="button" class="btn primary" id="rc-copy-btn">검사 결과 복사</button>
+        </div>
+        <p class="copy-status" id="rc-copy-status" role="status"></p>
+      </section>
+
+      <!-- Google AdSense Slot: 결과·복사 버튼 아래 (본문 시작 전, 반응형 디스플레이) -->
+      <div class="ad-slot" data-ad-slot="resume-check-after-result" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="section content-section" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <nav class="tool-head-links" aria-label="다른 서류 점검">
+      <a href="./registry.html">등기부등본</a>
+      <a href="./jeonse-contract.html">전세·월세 계약서</a>
+      <a href="./employment-contract.html">근로계약서</a>
+      <a href="./loan-contract.html">대출 계약서(약정서)</a>
+      <a href="./freelance-contract.html">프리랜서·용역 계약서</a>
+      <a href="./mask.html">개인정보 가리기</a>
+      <a href="./diff.html">수정본 비교</a>
+      <a href="./jeonse-safety.html">전세 안전도</a>
+      <a href="./resume-check.html" class="is-current">이력서 검사</a>
+      </nav>
+      <div class="section-head">
+        <h2 id="guide-title">이력서·자소서 검사 가이드</h2>
+        <p>기준일 2027-01-02 · 규칙 기반</p>
+      </div>
+      <article class="prose">
+<h2>제출 전에 무엇을 보나</h2>
+<p>이력서·경력기술서·자기소개서는 한 번 제출하면 되돌리기 어렵습니다. 다른 회사에 낼 지원서를 복사해 쓰다 보면 이전 회사명이 남거나, 연습했던 경력기술서의 사내 IP·내부 시스템 주소가 그대로 따라오는 일이 생깁니다. 이 도구는 붙여넣거나 .txt·.md 파일로 불러온 텍스트에서 ① 회사명 문제, ② 민감정보 노출, ③ 반복 단어·공백·문장부호 실수, ④ 글자수(공백 포함·제외)를 브라우저 안에서만 점검합니다.</p>
+<h2>이전 회사명 잔존과 다른 회사명 혼입</h2>
+<p>“(주)”, “㈜”, “주식회사”, “Inc.”, “Corp.”, “Co., Ltd.” 같은 법인 표기와 ○○그룹·○○은행·○○증권·○○보험·○○전자·○○건설 같은 상호 패턴으로 회사명 후보를 찾습니다. 지원 회사명을 입력하면 본문에 그 회사명이 몇 번 나오는지, 다른 회사명 후보가 섞였는지 비교하고, 이전 회사명 목록을 입력하면 각 이름이 몇 회 남았는지 줄 번호와 함께 보여 줍니다. 지원 회사명이 본문에 한 번도 나오지 않고 “귀사”만 쓰였다면 함께 알려 드립니다. 경력기술서에 이전 회사 경력을 적는 것은 정상이므로, 지원 동기·자기소개서에 남은 경우를 중심으로 확인하세요.</p>
+<h2>사내 IP·내부 도메인·주민번호·계좌·연락처</h2>
+<ul>
+<li><strong>사내 IP</strong>: 10.x.x.x, 172.16~31.x.x, 192.168.x.x 사설 IP 대역(RFC1918)을 찾습니다. 각 자리가 0~255인지 확인합니다.</li>
+<li><strong>내부 도메인·사내 URL</strong>: 주소의 호스트가 사설 IP·localhost·127.x이거나 .local, .internal, .corp, .lan, .intra, .home.arpa로 끝나는 경우, 첫 이름이 intranet·erp·groupware·sso·vpn·oa·mes·crm·scm·wiki·portal·confluence·jira·jenkins·gitlab·nexus·fileserver·nas·smb 등인 경우, 그리고 \\서버\공유 같은 내부 공유 경로(UNC)를 찾습니다.</li>
+<li><strong>주민등록번호</strong>: 앞 6자리와 뒤 7자리(900101-1234567, 공백 변형 포함) 중 생년월일이 실제 날짜인 경우를 찾아 가려서 보여 줍니다.</li>
+<li><strong>계좌번호</strong>: 하이픈으로 나뉜 10~14자리 숫자(110-123-456789 등)를 찾습니다. 사업자등록번호·카드번호·전화번호 모양은 제외합니다.</li>
+<li><strong>연락처</strong>: 휴대폰·일반 전화번호(010-1234-5678, 02-123-4567, 1588-1234)와 이메일 주소를 찾습니다. 결과에는 가린 값으로 표시됩니다.</li>
+</ul>
+<h2>반복 단어와 공백·문장부호</h2>
+<ul>
+<li>같은 단어가 바로 이어서 반복된 곳(예: “그리고 그리고”)과 3회 이상 자주 쓰인 단어를 찾아 줍니다.</li>
+<li>같은 줄에서 공백이 2칸 이상 이어진 곳(줄 앞 들여쓰기는 제외), 문장부호 앞 공백, 쉼표·마침표 뒤 공백 누락, !!!·???·... 처럼 문장부호가 3회 이상 반복된 곳을 찾습니다.</li>
+<li>괄호·따옴표 짝이 맞지 않는 경우, 줄 끝 공백과 탭 문자, 마침표 없이 끝난 긴 줄(참고)을 알려 줍니다.</li>
+</ul>
+<h2>글자수는 이렇게 셉니다</h2>
+<p>공백 포함 글자수는 줄바꿈을 포함한 텍스트 길이, 공백 제외 글자수는 공백·줄바꿈·탭을 뺀 길이입니다. 단어 수는 공백으로 나눈 어절 수, 문장 수는 마침표·물음표·느낌표로 끝난 문장 수(없으면 1)입니다. 채용 사이트의 글자수 제한 입력란에 붙여넣기 전에 두 숫자를 함께 확인하세요. 지원서 양식마다 줄바꿈을 1자로 세는 곳과 2자로 세는 곳이 있어, 여유 있게 남겨 두는 편이 안전합니다.</p>
+<h2>이 도구가 하지 않는 것</h2>
+<ul>
+<li>맞춤법·띄어쓰기를 전부 교정하지 않습니다. 기계적으로 확인할 수 있는 공백·문장부호·반복 단어만 짚어 줍니다.</li>
+<li>AI·외부 API를 쓰지 않으며, 문맥이나 지원 직무와의 적합성을 판단하지 않습니다.</li>
+<li>이미지·스캔본(PDF 사진, 캡처)은 읽지 못하고 복사·입력한 텍스트만 검사합니다.</li>
+<li>채용 사이트에 자동으로 지원하거나 제출하지 않습니다.</li>
+<li>입력한 텍스트를 서버로 전송하거나 저장하지 않습니다.</li>
+</ul>
+<div class="disclaimer-box"><strong>면책 안내</strong> 이 도구는 규칙 기반으로 회사명 후보·민감정보 패턴·문장부호 실수를 찾아 주는 참고 도구입니다. 모든 민감정보나 회사명을 찾는다고 보장하지 않으며, 다른 번호나 회사명을 잘못 찾을 수도 있습니다. 지원서 제출 전에는 표시된 미리보기와 원문을 직접 비교하고, 개인정보가 남지 않도록 확인하세요.</div>
+<p class="basis-line">기준일 2027-01-02 · 사설 IP 대역(RFC1918)과 한국 실생활에서 쓰는 주민등록번호·전화번호·계좌번호 형식을 기준으로 정리했습니다.</p>
+<ul class="source-list">
+<li><a href="https://www.law.go.kr/법령/개인정보보호법" target="_blank" rel="noopener noreferrer">개인정보 보호법 — 국가법령정보센터</a></li>
+<li><a href="https://www.pipc.go.kr/" target="_blank" rel="noopener noreferrer">개인정보보호위원회 — 개인정보 보호 안내</a></li>
+<li><a href="https://www.kisa.or.kr/" target="_blank" rel="noopener noreferrer">한국인터넷진흥원(KISA) — 개인정보 보호 자료</a></li>
+<li><a href="https://www.easylaw.go.kr/" target="_blank" rel="noopener noreferrer">찾기쉬운 생활법령정보 — 개인정보 보호</a></li>
+</ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section content-section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <p>민감정보 탐지와 회사명 점검 방식에 대해 자주 묻는 질문입니다.</p>
+      </div>
+      <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>입력한 이력서 내용이 서버로 전송되거나 저장되나요?</summary>
+            <div class="faq-a"><p>아니요. 붙여넣거나 불러온 텍스트는 이용자의 브라우저 안에서만 규칙으로 검사하며 어떤 서버로도 전송하지 않습니다. localStorage·sessionStorage에도 저장하지 않아 페이지를 새로 고치면 입력한 내용은 사라집니다. 외부 요청은 광고(Google AdSense) 스크립트뿐입니다.</p></div>
+          </details>
+          <details class="faq-item" open>
+            <summary>어떤 민감정보를 찾아 주나요?</summary>
+            <div class="faq-a"><p>주민등록번호(주민등록번호·외국인등록번호 형식), 사내 IP(10.x·172.16~31.x·192.168.x 사설 IP 대역), 내부 도메인·사내 URL(.local·.internal·.corp·intranet·erp·groupware·sso 등과 내부 공유 경로), 계좌번호(하이픈이 있는 10~14자리), 연락처(휴대폰·일반 전화번호·이메일)를 찾습니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>이전 회사명 잔존과 다른 회사명 혼입은 어떻게 판단하나요?</summary>
+            <div class="faq-a"><p>(주)·㈜·주식회사·Inc.·Corp. 같은 법인 표기와 ○○그룹·○○은행·○○증권 등 상호 패턴으로 회사명 후보를 찾고, 입력한 지원 회사명·이전 회사명 목록과 비교합니다. 규칙 기반이라 법인 표기가 없는 회사명은 놓칠 수 있고, 은행·보험 이름처럼 회사가 아닌 표현을 후보로 잡을 수도 있습니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>검사 결과가 완벽한가요?</summary>
+            <div class="faq-a"><p>아니요. 규칙(정규식) 기반이라 모양이 다른 민감정보나 회사명은 놓칠 수 있고, 계좌번호·전화번호처럼 숫자 모양이 겹치는 항목은 다른 번호를 잘못 찾을 수 있습니다. 맞춤법을 전부 교정하는 도구도 아닙니다. 제출 전에 표시된 미리보기와 원문을 직접 비교해 주세요.</p></div>
+          </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section content-section" id="related" aria-labelledby="related-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="related-title">함께 쓰면 좋은 도구</h2>
+        <p>이력서를 보내기 전에 개인정보를 가리고, 계약서·전세 점검까지 이어서 확인하세요.</p>
+      </div>
+      <div class="related-grid">
+        <a class="related-card" href="./mask.html">
+          <strong>개인정보 자동 가리기</strong>
+          <span class="rc-desc">이력서·계약서 초안을 보내기 전 주민번호·전화·계좌·이메일을 브라우저에서 가립니다.</span>
+          <span class="rc-go">개인정보 가리기 →</span>
+        </a>
+        <a class="related-card" href="./diff.html">
+          <strong>계약서 수정본 비교기</strong>
+          <span class="rc-desc">이력서·경력기술서 초안과 수정본에서 바뀐 문장과 숫자를 강조해 보여 줍니다.</span>
+          <span class="rc-go">수정본 비교하기 →</span>
+        </a>
+        <a class="related-card" href="./employment-contract.html">
+          <strong>근로계약서 점검</strong>
+          <span class="rc-desc">입사 전 근로계약서에 빠진 필수 기재 사항과 불리한 문구가 없는지 확인합니다.</span>
+          <span class="rc-go">근로계약서 점검하기 →</span>
+        </a>
+        <a class="related-card" href="./freelance-contract.html">
+          <strong>프리랜서·용역 계약서 점검</strong>
+          <span class="rc-desc">대금 지급·저작권·원천징수·해지 조건 등 프리랜서 계약의 핵심 조항을 짚어 줍니다.</span>
+          <span class="rc-go">용역 계약서 점검하기 →</span>
+        </a>
+        <a class="related-card" href="./jeonse-safety.html">
+          <strong>전세보증금 안전도 & 특약 생성기</strong>
+          <span class="rc-desc">이직과 함께 이사를 준비한다면 전세가율·선순위 부담률과 맞춤 특약을 확인하세요.</span>
+          <span class="rc-go">전세 안전도 점검하기 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <div><strong>모두닷</strong><small>생활에 필요한 작은 도구들</small></div>
+    </div>
+    <nav class="footer-links" aria-label="정책 및 안내">
+      <a href="https://modudot.com/">모두닷 홈</a>
+      <a href="./index.html">계약·서류 점검</a>
+      <a href="./about.html">사이트 소개</a>
+      <a href="./privacy.html">개인정보 처리방침</a>
+      <a href="./terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2027 모두닷. 모든 도구는 무료로 제공됩니다.</span>
+    <span>문의 <a href="mailto:contact@modudot.com">contact@modudot.com</a></span>
+    <span>붙여넣은 서류는 서버로 전송되지 않고 브라우저 안에서만 점검합니다.</span>
+  </div>
+</footer>
+
+<script src="./resume-check.js?v=13" defer></script>
+<script src="./share.js?v=13" defer></script>
+<script src="./pwa.js?v=13" defer></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="계약·서류 점검">
+  <rect width="64" height="64" rx="14" fill="#0b2545"/>
+  <circle cx="50" cy="10" r="22" fill="#123a66"/>
+  <path d="M17 13h23l7 7v31H17z" fill="#ffffff"/>
+  <path d="M40 13l7 7h-7z" fill="#d7e5fb"/>
+  <path d="M22 25h18M22 31h18M22 37h11" stroke="#b4c6e2" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="45" cy="46" r="11" fill="#0e9f6e" stroke="#ffffff" stroke-width="2"/>
+  <path d="M40 46.5l3.4 3.6 6.2-7" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

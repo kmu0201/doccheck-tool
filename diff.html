@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com https://static.cloudflareinsights.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://*.googleadservices.com https://*.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>계약서 수정본 비교기 — 초안·최종본 바뀐 문장·금액·날짜 Diff | 모두닷</title>
+<meta name="description" content="전세·근로·프리랜서 계약서 초안과 수정본을 붙여넣으면 추가·삭제된 문장과 금액·날짜·기간·퍼센트 변경을 강조해 주는 무료 비교 도구. 서버 전송 없이 브라우저에서만 동작합니다.">
+<meta name="keywords" content="계약서 비교, 계약서 수정본 비교, 계약서 diff, 문서 비교, 텍스트 비교, 전세 계약서 비교, 금액 변경, 날짜 변경, 계약서 수정 확인">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b2545">
+<meta name="author" content="모두닷">
+<link rel="canonical" href="https://doccheck.modudot.com/diff.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두닷">
+<meta property="og:title" content="계약서 수정본 비교기 — 초안·최종본 바뀐 문장·금액·날짜 Diff | 모두닷">
+<meta property="og:description" content="전세·근로·프리랜서 계약서 초안과 수정본을 붙여넣으면 추가·삭제된 문장과 금액·날짜·기간·퍼센트 변경을 강조해 주는 무료 비교 도구. 서버 전송 없이 브라우저에서만 동작합니다.">
+<meta property="og:url" content="https://doccheck.modudot.com/diff.html">
+<meta property="og:image" content="https://doccheck.modudot.com/icon-512.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="계약서 수정본 비교기 — 초안·최종본 바뀐 문장·금액·날짜 Diff | 모두닷">
+<meta name="twitter:description" content="전세·근로·프리랜서 계약서 초안과 수정본을 붙여넣으면 추가·삭제된 문장과 금액·날짜·기간·퍼센트 변경을 강조해 주는 무료 비교 도구. 서버 전송 없이 브라우저에서만 동작합니다.">
+<meta name="twitter:image" content="https://doccheck.modudot.com/icon-512.png">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css?v=13">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3354868182171200" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://doccheck.modudot.com/diff.html#app",
+        "name": "계약서 수정본 비교기 — 모두닷 계약·서류 점검",
+        "url": "https://doccheck.modudot.com/diff.html",
+        "description": "초안(원본)과 수정본(최종본) 계약서 텍스트를 비교해 추가·삭제된 문장과 금액·날짜·기간·퍼센트 변경을 강조하고 배지로 요약하는 무료 도구. 서버 전송 없이 브라우저에서만 동작합니다.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (웹 브라우저)",
+        "inLanguage": "ko-KR",
+        "browserRequirements": "JavaScript",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "isPartOf": {
+          "@id": "https://doccheck.modudot.com/#website"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://doccheck.modudot.com/#website",
+        "url": "https://doccheck.modudot.com/",
+        "name": "모두닷 계약·서류 점검",
+        "inLanguage": "ko-KR",
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://modudot.com/#organization",
+          "name": "모두닷",
+          "alternateName": [
+            "modudot",
+            "modudot.com"
+          ],
+          "url": "https://modudot.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "계약·서류 점검",
+            "item": "https://doccheck.modudot.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "계약서 수정본 비교",
+            "item": "https://doccheck.modudot.com/diff.html"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "입력한 계약서가 서버로 전송되거나 저장되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 초안과 수정본 텍스트는 이용자의 브라우저 안에서만 비교하며 어떤 서버로도 전송하지 않습니다. localStorage·sessionStorage에도 저장하지 않아 페이지를 새로 고치면 사라집니다. 외부 요청은 광고(Google AdSense) 스크립트뿐입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "어떻게 다른 부분을 표시하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "단어(어절) 단위로 비교해 삭제된 부분은 빨간색 취소선, 추가된 부분은 초록색으로 표시합니다. 숫자·날짜·금액·기간·퍼센트처럼 숫자가 바뀐 곳은 추가·삭제로 세지 않고 주황색 밑줄과 별도 배지(숫자/날짜 변경)로 따로 모아 보여 줍니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "숫자/날짜 변경은 어떻게 세나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "같은 자리에서 숫자로 시작하는 토큰이 다른 숫자 토큰으로 바뀐 짝을 1건으로 셉니다. 예를 들어 250,000,000원이 280,000,000원으로 바뀌면 1건, 2027년 1월 15일이 2027년 1월 22일로 바뀌면 15일→22일 1건입니다. 두 문서가 완전히 같으면 세 건수는 모두 0건입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "결과를 PDF로 저장하거나 인쇄할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네. 비교 결과의 인쇄 버튼을 누르면 브라우저 인쇄 창이 열리고, 프린터에서 PDF 저장을 고르면 비교 결과만 깔끔하게 담긴 PDF로 저장할 수 있습니다. 비교 결과 복사 버튼으로 요약과 변경 목록을 텍스트로 복사할 수도 있습니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+</script>
+</head>
+<body data-template="diff">
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://modudot.com/" aria-label="모두닷 홈">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <span class="brand-text">모두닷</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a class="pwa-install-btn" href="https://modudot.com/install" aria-label="앱 설치"><svg class="pwa-install-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span class="pwa-install-text">설치</span></a>
+      <details class="nav-tools">
+        <summary aria-controls="modudot-menu-life">전체 도구 <span class="nav-caret" aria-hidden="true">▾</span></summary>
+        <div class="nav-menu nav-menu-tools" id="modudot-menu-life">
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-life">
+            <span class="modudot-menu-title" id="modudot-cat-life">💰 생활·금융</span>
+            <a href="https://calculator.modudot.com/">생활·금융 계산기</a>
+            <a href="https://doccheck.modudot.com/" aria-current="page">계약·서류 점검</a>
+            <a href="https://exchange.modudot.com/">오늘 환율</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-doc">
+            <span class="modudot-menu-title" id="modudot-cat-doc">📁 문서·이미지</span>
+            <a href="https://imagetool.modudot.com/">이미지 편집기</a>
+            <a href="https://pdftool.modudot.com/">PDF 생성·편집기</a>
+            <a href="https://sheettool.modudot.com/">엑셀·CSV 변환기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-biz">
+            <span class="modudot-menu-title" id="modudot-cat-biz">💼 비즈니스</span>
+            <a href="https://qrtool.modudot.com/">QR 생성기</a>
+            <a href="https://seotool.modudot.com/">SEO·마케팅 도구</a>
+            <a href="https://networktool.modudot.com/">네트워크·보안 도구</a>
+          </div>
+        </div>
+      </details>
+      <a class="nav-link" href="./guide-jeonse-clauses.html">가이드</a>
+      <a class="nav-link" href="https://modudot.com/about">소개</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-toggle" id="navMoreToggle" aria-expanded="false" aria-haspopup="true" aria-controls="navMoreMenu" aria-label="메뉴 더 보기"><span aria-hidden="true">≡</span></button>
+        <div class="nav-menu nav-menu-more" id="navMoreMenu" hidden>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-pages">
+            <span class="modudot-menu-title" id="nav-more-pages">주요 페이지</span>
+            <a href="./index.html">계약·서류 점검 홈</a>
+            <a href="./registry.html">등기부등본 점검</a>
+            <a href="./jeonse-contract.html">전세·월세 계약서</a>
+            <a href="./employment-contract.html">근로계약서</a>
+            <a href="./loan-contract.html">대출 계약서(약정서)</a>
+            <a href="./freelance-contract.html">프리랜서·용역 계약서</a>
+            <a href="./mask.html">개인정보 자동 가리기</a>
+            <a href="./diff.html">계약서 수정본 비교</a>
+            <a href="./jeonse-safety.html">전세보증금 안전도</a>
+            <a href="./resume-check.html">이력서·자소서 검사</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-guides">
+            <span class="modudot-menu-title" id="nav-more-guides">가이드</span>
+            <a href="./guide-jeonse-clauses.html">전세 계약 특약 문구 10개</a>
+            <a href="./guide-registry-risk.html">등기부등본 위험 신호 판독</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-site">
+            <span class="modudot-menu-title" id="nav-more-site">모두닷</span>
+            <a href="https://modudot.com/about">소개</a>
+            <a href="./privacy.html">개인정보 처리방침</a>
+            <a href="./terms.html">이용약관</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">모두닷 계약·서류 점검</span>
+    <div class="trust-badge" role="note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 100% 브라우저 처리 — 입력한 계약서 서버 전송 0</div>
+    <h1>초안과 수정본의 바뀐 문장·숫자를<br class="br-wide"> 한눈에 짚어 줍니다</h1>
+    <p class="lead">삭제 빨강 · 추가 초록 · 금액·날짜·기간·퍼센트 변경은 따로 모아 배지로 — 규칙 기반·기기 내 동작.</p>
+  </div>
+</section>
+
+<!-- Google AdSense Slot: 도구 상단 (제목 아래, 반응형 디스플레이) -->
+<div class="wrap"><div class="ad-slot" data-ad-slot="diff-top" aria-hidden="true"></div></div>
+
+<main id="main">
+  <section class="section tool-section" id="tool" aria-labelledby="tool-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <div>
+          <h2 id="tool-title">계약서 수정본 비교기</h2>
+          <p>초안(원본)과 수정본(최종본)을 붙여넣으면 바뀐 문장과 숫자 변경을 강조해 보여 줍니다.</p>
+        </div>
+        <span class="local-chip">서버 전송 없음 · 무료</span>
+      </div>
+
+      <div class="panel doc-panel diff-panel">
+        <div class="diff-inputs">
+          <div class="field-group">
+            <div class="diff-field-head">
+              <label for="diff-a">초안 (원본)</label>
+              <label class="btn ghost tiny file-btn" for="diff-a-file">파일 불러오기</label>
+              <input class="sr-only" type="file" id="diff-a-file" accept=".txt,.md,.csv,text/plain,text/markdown,text/csv" aria-label="초안 파일 불러오기">
+            </div>
+            <textarea id="diff-a" rows="9" placeholder="수정 전 초안(원본)을 붙여넣으세요" autocomplete="off" spellcheck="false"></textarea>
+            <p class="field-hint file-name" id="diff-a-file-name"></p>
+          </div>
+          <div class="field-group">
+            <div class="diff-field-head">
+              <label for="diff-b">수정본 (최종본)</label>
+              <label class="btn ghost tiny file-btn" for="diff-b-file">파일 불러오기</label>
+              <input class="sr-only" type="file" id="diff-b-file" accept=".txt,.md,.csv,text/plain,text/markdown,text/csv" aria-label="수정본 파일 불러오기">
+            </div>
+            <textarea id="diff-b" rows="9" placeholder="수정 후 최종본을 붙여넣으세요" autocomplete="off" spellcheck="false"></textarea>
+            <p class="field-hint file-name" id="diff-b-file-name"></p>
+          </div>
+        </div>
+        <div class="diff-toolbar">
+          <label class="check-row diff-only-row" for="diff-changed-only">
+            <input type="checkbox" id="diff-changed-only">
+            <span>달라진 부분만 보기<small>바뀐 곳 주변만 남기고 나머지 구간은 접어서 보여 줍니다.</small></span>
+          </label>
+        </div>
+        <div class="doc-actions">
+          <button type="button" class="btn primary" id="diff-run-btn">비교하기</button>
+          <button type="button" class="btn ghost" id="diff-sample-btn">예시 채우기</button>
+          <button type="button" class="btn ghost" id="diff-clear-btn">지우기</button>
+        </div>
+        <ul class="doc-limits">
+          <li>규칙 기반 · 이미지/스캔 불가 · 복사한 텍스트만 가능</li>
+          <li>글자 비교일 뿐 의미·법적 효력을 판단하지 않습니다</li>
+          <li>입력한 텍스트는 서버로 보내지 않으며 어디에도 저장하지 않습니다.</li>
+        </ul>
+        <p class="local-note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 입력한 계약서는 어떤 서버로도 전송·저장되지 않습니다. 광고(Google AdSense) 스크립트 외 외부 요청을 하지 않습니다.</p>
+      </div>
+
+      <p class="empty-msg" id="empty-msg" hidden></p>
+
+      <section class="result-area" id="result" hidden aria-live="polite">
+        <h2 class="print-only">계약서 수정본 비교 결과</h2>
+        <div class="summary">
+          <div class="summary-chips">
+            <div class="sum-chip sum-add"><span class="dot"></span>추가 <b id="diff-count-add">0</b><span class="sum-unit">건</span></div>
+            <div class="sum-chip sum-del"><span class="dot"></span>삭제 <b id="diff-count-del">0</b><span class="sum-unit">건</span></div>
+            <div class="sum-chip sum-num"><span class="dot"></span>숫자/날짜 변경 <b id="diff-count-num">0</b><span class="sum-unit">건</span></div>
+          </div>
+          <div class="summary-foot">
+            <p class="summary-line" id="diff-summary-line"></p>
+            <button type="button" class="btn ghost tiny share-btn" data-share-tool="diff" hidden><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1"/></svg> 공유</button>
+          </div>
+          <p class="summary-legend" id="diff-same-note" hidden>두 문서의 내용이 같습니다. 바뀐 부분이 없습니다.</p>
+        </div>
+        <div class="highlight-panel diff-num-panel" id="diff-num-panel" hidden>
+          <div class="highlight-head">
+            <h3>숫자·날짜 변경</h3>
+            <p>금액·날짜·기간·퍼센트가 바뀐 곳</p>
+          </div>
+          <div class="diff-num-list" id="diff-num-list"></div>
+        </div>
+        <div class="highlight-panel">
+          <div class="highlight-head">
+            <h3>비교 결과</h3>
+            <p id="diff-view-note"></p>
+          </div>
+          <div class="diff-legend">
+            <span><i class="lg-add"></i>추가</span>
+            <span><i class="lg-del"></i>삭제</span>
+            <span><i class="lg-num"></i>숫자·날짜 변경</span>
+          </div>
+          <div class="diff-view" id="diff-view"></div>
+          <div class="mask-actions no-print">
+            <button type="button" class="btn primary" id="diff-copy-btn">비교 결과 복사</button>
+            <button type="button" class="btn ghost" id="diff-print-btn">인쇄 · PDF 저장</button>
+          </div>
+          <p class="copy-status no-print" id="diff-copy-status" role="status"></p>
+        </div>
+      </section>
+
+      <!-- Google AdSense Slot: 결과·복사 버튼 아래 (본문 시작 전, 반응형 디스플레이) -->
+      <div class="ad-slot" data-ad-slot="diff-after-result" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="section content-section" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <nav class="tool-head-links" aria-label="다른 서류 점검">
+      <a href="./registry.html">등기부등본</a>
+      <a href="./jeonse-contract.html">전세·월세 계약서</a>
+      <a href="./employment-contract.html">근로계약서</a>
+      <a href="./loan-contract.html">대출 계약서(약정서)</a>
+      <a href="./freelance-contract.html">프리랜서·용역 계약서</a>
+      <a href="./mask.html">개인정보 가리기</a>
+      <a href="./diff.html" class="is-current">수정본 비교</a>
+      <a href="./jeonse-safety.html">전세 안전도</a>
+      <a href="./resume-check.html">이력서 검사</a>
+      </nav>
+      <div class="section-head">
+        <h2 id="guide-title">계약서 수정본 비교 가이드</h2>
+        <p>기준일 2027-01-02 · 단어 단위 비교</p>
+      </div>
+      <article class="prose">
+<h2>계약서 초안과 수정본, 무엇이 달라졌나요</h2>
+<p>임대차·근로·프리랜서 계약서는 특약 한 줄, 보증금 얼마, 잔금 날짜 하루가 바뀌는 것만으로 조건이 크게 달라집니다. 이 도구는 초안(원본)과 수정본(최종본) 텍스트를 단어(어절) 단위로 비교해 삭제된 부분은 빨간 취소선, 추가된 부분은 초록색으로 표시하고, 금액·날짜·기간·퍼센트처럼 숫자가 바뀐 곳은 따로 배지로 모아 보여 줍니다. 모든 비교는 브라우저 안에서만 이뤄지며 입력한 계약서는 서버로 전송되지 않습니다.</p>
+<h2>비교 결과 읽는 법</h2>
+<ul>
+<li><strong>추가</strong>: 수정본에 새로 생긴 문장·단어입니다. 초록색으로 표시하고 건수를 셉니다.</li>
+<li><strong>삭제</strong>: 초안에는 있었는데 수정본에서 빠진 문장·단어입니다. 빨간 취소선으로 표시합니다.</li>
+<li><strong>숫자/날짜 변경</strong>: 250,000,000원 → 280,000,000원, 2027년 1월 15일 → 2027년 1월 22일처럼 같은 자리의 숫자가 바뀐 짝입니다. 추가·삭제와 따로 세어 주황색 밑줄과 배지 목록으로 보여 줍니다.</li>
+</ul>
+<h2>숫자를 따로 모아 보여 주는 이유</h2>
+<p>계약서에서 금액·날짜·기간·퍼센트는 조항 하나보다 조건을 크게 바꿉니다. 글자 비교만으로는 250,000,000원과 280,000,000원이 한 단어가 통째로 바뀐 것처럼 보여 놓치기 쉽습니다. 이 도구는 숫자로 시작하는 토큰이 다른 숫자 토큰으로 바뀐 경우를 찾아 숫자/날짜 변경으로 묶고, 어떤 값이 어떤 값으로 바뀌었는지 배지로 나열합니다. 두 문서가 완전히 같으면 추가·삭제·숫자/날짜 변경이 모두 0건으로 표시됩니다.</p>
+<h2>이럴 때 특히 유용합니다</h2>
+<p>중개사가 보내온 특약 수정본이 초안과 어디가 다른지 모르겠을 때, 상대방이 금액만 조금 바꿨다고 했는데 정말 금액·날짜만 바뀌었는지 확인하고 싶을 때, 여러 번 주고받은 근로계약서 중 최종본이 어떤 조건으로 바뀌었는지 정리할 때 유용합니다. 비교 전에 두 문서의 양식·줄바꿈이 많이 다르면 결과가 장황해질 수 있으니, 같은 양식에서 바뀐 부분을 비교하는 것이 가장 깔끔합니다.</p>
+<h2>자주 놓치는 변경 예시</h2>
+<ul>
+<li><strong>금액</strong>: 보증금 250,000,000원 → 280,000,000원, 계약금 25,000,000원 → 28,000,000원, 월 관리비 150,000원 → 160,000원</li>
+<li><strong>날짜</strong>: 잔금 지급일 2027년 1월 15일 → 2027년 1월 22일, 계약 시작일·종료일 변경</li>
+<li><strong>기간</strong>: 24개월 → 12개월, 2년 → 1년</li>
+<li><strong>비율</strong>: 연체이자율 0.5% → 0.8%, 중도상환수수료율 1.2% → 1.5%</li>
+</ul>
+<p>이런 값은 한 글자만 달라져도 조건이 크게 바뀌므로, 비교 결과에서 숫자·날짜 변경 배지를 먼저 훑은 뒤 삭제·추가된 문장을 확인하는 순서가 좋습니다. 수정본을 상대방에게 다시 보내기 전에는 <a href="./mask.html">개인정보 자동 가리기</a>로 주민등록번호·계좌번호·연락처를 가리고, <a href="./jeonse-contract.html">전세·월세 계약서 점검</a>으로 빠진 조항이 없는지 함께 확인해 보세요.</p>
+<h2>달라진 부분만 보기 · 복사 · 인쇄(PDF)</h2>
+<p>수정본이 길면 달라진 부분만 보기를 켜서 바뀐 곳 주변만 남기고 나머지 구간은 접어 볼 수 있습니다. 체크를 끄면 두 문서 전체를 변경 표시와 함께 보여 줍니다. 비교 결과 복사 버튼은 한 줄 요약과 숫자/날짜 변경, 삭제·추가된 내용을 텍스트로 클립보드에 담고, 인쇄 버튼은 브라우저 인쇄 창을 열어 프린터에서 PDF 저장을 고를 수 있게 합니다. 인쇄할 때는 입력 칸과 안내 문구를 빼고 비교 결과만 담깁니다.</p>
+<h2>이 도구가 하지 않는 것</h2>
+<ul>
+<li>이미지·스캔본(PDF 사진, 캡처)은 읽지 못하고 복사·입력한 텍스트만 비교합니다.</li>
+<li>문장의 뜻이나 법적 효력을 판단하지 않으며, 어떤 쪽이 유리한지 평가하지 않습니다.</li>
+<li>표·서식·글꼴 변경처럼 글자에 남지 않는 수정은 비교하지 못합니다.</li>
+<li>입력한 텍스트를 서버로 전송하거나 저장하지 않으며, AI·외부 API를 쓰지 않습니다.</li>
+</ul>
+<div class="disclaimer-box"><strong>면책 안내</strong>이 도구는 두 텍스트의 차이를 기계적으로 비교해 보여 주는 참고 도구이며 법률 자문이 아닙니다. 계약 전에는 최종 계약서 원본과 전문가(변호사·법무사·공인중개사·노무사)의 확인을 함께 하세요.</div>
+<p class="basis-line">기준일 2027-01-02 · 단어(어절) 단위 비교 · 숫자/날짜 변경 별도 집계</p>
+<ul class="source-list">
+<li><a href="https://www.law.go.kr/법령/주택임대차보호법" target="_blank" rel="noopener noreferrer">주택임대차보호법 — 국가법령정보센터</a></li>
+<li><a href="https://www.law.go.kr/법령/근로기준법" target="_blank" rel="noopener noreferrer">근로기준법 — 국가법령정보센터</a></li>
+<li><a href="https://www.law.go.kr/법령/민법" target="_blank" rel="noopener noreferrer">민법 — 국가법령정보센터</a></li>
+</ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section content-section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <p>비교 방식과 개인정보 처리에 대해 자주 묻는 질문입니다.</p>
+      </div>
+      <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>입력한 계약서가 서버로 전송되거나 저장되나요?</summary>
+            <div class="faq-a"><p>아니요. 초안과 수정본 텍스트는 이용자의 브라우저 안에서만 비교하며 어떤 서버로도 전송하지 않습니다. localStorage·sessionStorage에도 저장하지 않아 페이지를 새로 고치면 사라집니다. 외부 요청은 광고(Google AdSense) 스크립트뿐입니다.</p></div>
+          </details>
+          <details class="faq-item" open>
+            <summary>어떻게 다른 부분을 표시하나요?</summary>
+            <div class="faq-a"><p>단어(어절) 단위로 비교해 삭제된 부분은 빨간색 취소선, 추가된 부분은 초록색으로 표시합니다. 숫자·날짜·금액·기간·퍼센트처럼 숫자가 바뀐 곳은 추가·삭제로 세지 않고 주황색 밑줄과 별도 배지(숫자/날짜 변경)로 따로 모아 보여 줍니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>숫자/날짜 변경은 어떻게 세나요?</summary>
+            <div class="faq-a"><p>같은 자리에서 숫자로 시작하는 토큰이 다른 숫자 토큰으로 바뀐 짝을 1건으로 셉니다. 예를 들어 250,000,000원이 280,000,000원으로 바뀌면 1건, 2027년 1월 15일이 2027년 1월 22일로 바뀌면 15일→22일 1건입니다. 두 문서가 완전히 같으면 세 건수는 모두 0건입니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>결과를 PDF로 저장하거나 인쇄할 수 있나요?</summary>
+            <div class="faq-a"><p>네. 비교 결과의 인쇄 버튼을 누르면 브라우저 인쇄 창이 열리고, 프린터에서 PDF 저장을 고르면 비교 결과만 깔끔하게 담긴 PDF로 저장할 수 있습니다. 비교 결과 복사 버튼으로 요약과 변경 목록을 텍스트로 복사할 수도 있습니다.</p></div>
+          </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section content-section" id="related" aria-labelledby="related-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="related-title">함께 쓰면 좋은 도구</h2>
+        <p>수정본을 비교한 뒤 계약서 점검과 개인정보 가리기까지 이어서 확인하세요.</p>
+      </div>
+      <div class="related-grid">
+        <a class="related-card" href="./mask.html">
+          <strong>개인정보 자동 가리기 (로컬 마스킹)</strong>
+          <span class="rc-desc">주민등록번호·전화·이메일·계좌·카드번호를 브라우저에서 부분 가림·완전 가림으로 바꿉니다.</span>
+          <span class="rc-go">개인정보 가리기 →</span>
+        </a>
+        <a class="related-card" href="./jeonse-contract.html">
+          <strong>전세·월세 계약서 점검</strong>
+          <span class="rc-desc">전세 계약서 본문과 특약에서 빠진 필수 조항과 위험 문구를 찾아 줍니다.</span>
+          <span class="rc-go">계약서 점검하기 →</span>
+        </a>
+        <a class="related-card" href="./employment-contract.html">
+          <strong>근로계약서 점검</strong>
+          <span class="rc-desc">근로기준법 제17조 필수 기재 사항과 불리할 수 있는 문구를 짚어 줍니다.</span>
+          <span class="rc-go">근로계약서 점검하기 →</span>
+        </a>
+        <a class="related-card" href="./freelance-contract.html">
+          <strong>프리랜서·용역 계약서 점검</strong>
+          <span class="rc-desc">대금 지급 시기·저작권 귀속·수정 횟수·해지 조건을 확인합니다.</span>
+          <span class="rc-go">프리랜서 계약서 점검하기 →</span>
+        </a>
+        <a class="related-card" href="./loan-contract.html">
+          <strong>대출 계약서(약정서) 점검</strong>
+          <span class="rc-desc">금리 방식·중도상환수수료·연체이자율·상환 방식 등 핵심 조항을 뽑아 보여 줍니다.</span>
+          <span class="rc-go">대출 계약서 점검하기 →</span>
+        </a>
+        <a class="related-card" href="./registry.html">
+          <strong>등기부등본 갑구·을구 점검</strong>
+          <span class="rc-desc">소유자·근저당·압류·가등기·신탁과 선순위 채권 대비 보증금 비율을 확인합니다.</span>
+          <span class="rc-go">등기부등본 점검하기 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <div><strong>모두닷</strong><small>생활에 필요한 작은 도구들</small></div>
+    </div>
+    <nav class="footer-links" aria-label="정책 및 안내">
+      <a href="https://modudot.com/">모두닷 홈</a>
+      <a href="./index.html">계약·서류 점검</a>
+      <a href="./about.html">사이트 소개</a>
+      <a href="./privacy.html">개인정보 처리방침</a>
+      <a href="./terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2027 모두닷. 모든 도구는 무료로 제공됩니다.</span>
+    <span>문의 <a href="mailto:contact@modudot.com">contact@modudot.com</a></span>
+    <span>붙여넣은 서류는 서버로 전송되지 않고 브라우저 안에서만 점검합니다.</span>
+  </div>
+</footer>
+
+<script src="./diff.js?v=13" defer></script>
+<script src="./share.js?v=13" defer></script>
+<script src="./pwa.js?v=13" defer></script>
+</body>
+</html>
