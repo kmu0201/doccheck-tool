@@ -9,7 +9,7 @@
  *  - 다른 도메인(AdSense·입력한 미리보기 이미지 등) 요청은 가로채지 않고 그대로 네트워크로 보냅니다.
  *  - 캐시 이름에 버전을 붙여, 새 워커가 설치되면 옛 캐시는 지웁니다.
  */
-const VERSION = 'v13';
+const VERSION = 'v14';
 const CACHE = 'modudot-doccheck-' + VERSION;
 
 const CORE = [
@@ -29,21 +29,21 @@ const CORE = [
   './about.html',
   './privacy.html',
   './terms.html',
-  './styles.css?v=13',
-  './core.js?v=13',
-  './app.js?v=13',
-  './mask.js?v=13',
-  './diff.js?v=13',
-  './jeonse-safety.js?v=13',
-  './resume-check.js?v=13',
-  './guide-copy.js?v=13',
-  './share.js?v=13',
-  './pwa.js?v=13',
-  './templates/registry.js?v=13',
-  './templates/jeonse-contract.js?v=13',
-  './templates/employment-contract.js?v=13',
-  './templates/loan-contract.js?v=13',
-  './templates/freelance-contract.js?v=13',
+  './styles.css?v=14',
+  './core.js?v=14',
+  './app.js?v=14',
+  './mask.js?v=14',
+  './diff.js?v=14',
+  './jeonse-safety.js?v=14',
+  './resume-check.js?v=14',
+  './guide-copy.js?v=14',
+  './share.js?v=14',
+  './pwa.js?v=14',
+  './templates/registry.js?v=14',
+  './templates/jeonse-contract.js?v=14',
+  './templates/employment-contract.js?v=14',
+  './templates/loan-contract.js?v=14',
+  './templates/freelance-contract.js?v=14',
   './favicon.svg',
   './icon-192.png',
   './icon-512.png',

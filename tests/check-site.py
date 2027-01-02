@@ -126,7 +126,7 @@ def main():
     srcs = re.findall(r'<script[^>]+src="([^"]+)"', index)
     allowed = [s for s in srcs if s.startswith("https://pagead2.googlesyndication.com/") or s.startswith("./")]
     check(srcs == allowed, "index 외부 스크립트는 AdSense뿐 (%s)" % srcs)
-    check("./pwa.js?v=13" in index and "./core.js" not in index and "./app.js" not in index, "index는 pwa.js만 로드(도구 엔진은 서류 페이지에서)")
+    check("./pwa.js?v=14" in index and "./core.js" not in index and "./app.js" not in index, "index는 pwa.js만 로드(도구 엔진은 서류 페이지에서)")
     check(not re.search(r'<link[^>]+rel="stylesheet"[^>]+href="https?://', index), "외부 CSS/CDN 링크 없음")
     check(not re.search(r'\son[a-z]+\s*=\s*"', index), "index 인라인 이벤트 핸들러 없음")
     for t in TOOLS:
@@ -246,9 +246,9 @@ def main():
         title_m = re.search(r"<title>(.*?)</title>", text, re.S).group(1)
         check(title_m.endswith("| 모두닷"), "%s: 제목 형식 '… | 모두닷' (%s)" % (f, title_m))
         check('body data-template="%s"' % t in text, "%s: body data-template=%s" % (f, t))
-        check('<script src="./templates/%s.js?v=13" defer></script>' % t in text, "%s: 템플릿 %s.js 로드 (?v=13)" % (f, t))
-        check('<script src="./core.js?v=13" defer></script>' in text and '<script src="./app.js?v=13" defer></script>' in text and '<script src="./pwa.js?v=13" defer></script>' in text,
-              "%s: core.js·app.js·pwa.js 로드 (?v=13)" % f)
+        check('<script src="./templates/%s.js?v=14" defer></script>' % t in text, "%s: 템플릿 %s.js 로드 (?v=14)" % (f, t))
+        check('<script src="./core.js?v=14" defer></script>' in text and '<script src="./app.js?v=14" defer></script>' in text and '<script src="./pwa.js?v=14" defer></script>' in text,
+              "%s: core.js·app.js·pwa.js 로드 (?v=14)" % f)
         check(not re.search(r'\son[a-z]+\s*=\s*"', text), "%s: 인라인 이벤트 핸들러 없음" % f)
         for eid in ["doc-text", "save-local", "analyze-btn", "sample-btn", "clear-btn", "extra-inputs", "result",
                     "summary", "registry-panel", "items-list", "risks-list", "checks-list", "doc-highlight", "hl-count", "empty-msg"]:
@@ -409,13 +409,13 @@ def main():
                                            "empty-msg", "result", "mask-summary-line", "mask-type-chips", "mask-hl-count", "mask-preview",
                                            "mask-output", "mask-detections-panel", "mask-detections-body", "mask-copy-btn", "mask-download-btn",
                                            "mask-copy-status"],
-                 "scripts": ["./mask.js?v=13", "./share.js?v=13", "./pwa.js?v=13"]}, 
+                 "scripts": ["./mask.js?v=14", "./share.js?v=14", "./pwa.js?v=14"]}, 
         "diff": {"h1": "수정본", "ids": ["diff-a", "diff-b", "diff-a-file", "diff-b-file", "diff-a-file-name", "diff-b-file-name",
                                            "diff-changed-only", "diff-run-btn", "diff-sample-btn", "diff-clear-btn", "empty-msg", "result",
                                            "diff-count-add", "diff-count-del", "diff-count-num", "diff-summary-line", "diff-same-note",
                                            "diff-num-panel", "diff-num-list", "diff-view", "diff-view-note", "diff-copy-btn", "diff-print-btn",
                                            "diff-copy-status"],
-                 "scripts": ["./diff.js?v=13", "./share.js?v=13", "./pwa.js?v=13"]}, 
+                 "scripts": ["./diff.js?v=14", "./share.js?v=14", "./pwa.js?v=14"]}, 
     }
     for n in NEW_TOOLS:
         f = n + ".html"
@@ -431,7 +431,7 @@ def main():
         check('body data-template="%s"' % n in text, "%s: body data-template=%s" % (f, n))
         for s in meta["scripts"]:
             check('<script src="%s" defer></script>' % s in text, "%s: %s 로드" % (f, s))
-        check('<link rel="stylesheet" href="./styles.css?v=13">' in text, "%s: styles.css?v=13" % f)
+        check('<link rel="stylesheet" href="./styles.css?v=14">' in text, "%s: styles.css?v=14" % f)
         check(not re.search(r'\son[a-z]+\s*=\s*"', text), "%s: 인라인 이벤트 핸들러 없음" % f)
         for eid in meta["ids"]:
             check(('id="%s"' % eid) in text, "%s: 요소 #%s 존재" % (f, eid))
@@ -478,7 +478,7 @@ def main():
     check(re.search(r"@media print", (ROOT / "styles.css").read_text(encoding="utf-8")) is not None, "styles.css: @media print 규칙")
     sw_js2 = (ROOT / "sw.js").read_text(encoding="utf-8")
     for n in NEW_TOOLS:
-        check("'./%s.html'" % n in sw_js2 and "'./%s.js?v=13'" % n in sw_js2, "PWA sw.js: CORE에 %s 페이지·스크립트(?v=13) 포함" % n)
+        check("'./%s.html'" % n in sw_js2 and "'./%s.js?v=14'" % n in sw_js2, "PWA sw.js: CORE에 %s 페이지·스크립트(?v=14) 포함" % n)
 
 
     print("== 전세보증금 안전도·이력서 검사기 (jeonse-safety · resume-check) ==")
@@ -491,7 +491,7 @@ def main():
                     "js-burden-bar", "js-light", "js-light-emoji", "js-light-text", "js-light-reasons",
                     "js-guarantee-list", "js-clause-list", "js-clause-count", "js-clause-chips", "js-copy-all-btn",
                     "js-copy-status"],
-            "scripts": ["./jeonse-safety.js?v=13", "./share.js?v=13", "./pwa.js?v=13"],
+            "scripts": ["./jeonse-safety.js?v=14", "./share.js?v=14", "./pwa.js?v=14"],
             "adslots": ["jeonse-safety-top", "jeonse-safety-after-result"],
         },
         "resume-check": {
@@ -501,7 +501,7 @@ def main():
                     "rc-count-company", "rc-count-style", "rc-summary-line", "rc-count-with", "rc-count-without",
                     "rc-count-words", "rc-count-sentences", "rc-company-list", "rc-sensitive-list", "rc-style-list",
                     "rc-repeat-list", "rc-preview", "rc-hl-count", "rc-copy-btn", "rc-copy-status"],
-            "scripts": ["./resume-check.js?v=13", "./share.js?v=13", "./pwa.js?v=13"],
+            "scripts": ["./resume-check.js?v=14", "./share.js?v=14", "./pwa.js?v=14"],
             "adslots": ["resume-check-top", "resume-check-after-result"],
         },
     }
@@ -519,7 +519,7 @@ def main():
         check('body data-template="%s"' % n in text, "%s: body data-template=%s" % (f, n))
         for sc in meta["scripts"]:
             check('<script src="%s" defer></script>' % sc in text, "%s: %s 로드" % (f, sc))
-        check('<link rel="stylesheet" href="./styles.css?v=13">' in text, "%s: styles.css?v=13" % f)
+        check('<link rel="stylesheet" href="./styles.css?v=14">' in text, "%s: styles.css?v=14" % f)
         check(not re.search(r'\son[a-z]+\s*=\s*"', text), "%s: 인라인 이벤트 핸들러 없음" % f)
         for eid in meta["ids"]:
             check(('id="%s"' % eid) in text, "%s: 요소 #%s 존재" % (f, eid))
@@ -614,17 +614,17 @@ def main():
     print("== PWA (오프라인 캐시 · 개별 앱 설치 UI 없음) ==")
     check(not (ROOT / "manifest.json").exists(), "PWA: 개별 manifest.json 없음")
     sw_js = (ROOT / "sw.js").read_text(encoding="utf-8")
-    check("const VERSION = 'v13';" in sw_js, "PWA sw.js: VERSION v13")
+    check("const VERSION = 'v14';" in sw_js, "PWA sw.js: VERSION v14")
     check("const CACHE = 'modudot-doccheck-' + VERSION;" in sw_js, "PWA sw.js: 캐시 이름 modudot-doccheck-")
     pwa_core = re.findall(r"'\./[^']*'", sw_js.split("const CORE = [")[1].split("];")[0])
     check(len(pwa_core) >= 20 and all(c == "'./'" or (ROOT / c.strip("'").lstrip("./").split("?")[0]).exists() for c in pwa_core),
           "PWA sw.js: 프리캐시 CORE %d개 모두 로컬 파일 존재" % len(pwa_core))
     for t in TOOLS:
-        check("'./%s.html'" % t in pwa_core and "'./templates/%s.js?v=13'" % t in pwa_core, "PWA sw.js: CORE에 %s 페이지·템플릿(?v=13) 포함" % t)
+        check("'./%s.html'" % t in pwa_core and "'./templates/%s.js?v=14'" % t in pwa_core, "PWA sw.js: CORE에 %s 페이지·템플릿(?v=14) 포함" % t)
     for g in GUIDES:
         check("'./%s.html'" % g in pwa_core, "PWA sw.js: CORE에 %s.html 포함" % g)
-    check("'./guide-copy.js?v=13'" in pwa_core, "PWA sw.js: CORE에 guide-copy.js?v=13 포함")
-    check("'./share.js?v=13'" in pwa_core, "PWA sw.js: CORE에 share.js?v=13 포함")
+    check("'./guide-copy.js?v=14'" in pwa_core, "PWA sw.js: CORE에 guide-copy.js?v=14 포함")
+    check("'./share.js?v=14'" in pwa_core, "PWA sw.js: CORE에 share.js?v=14 포함")
 
     print("== 결과 공유 (share.js) ==")
     share_js = (ROOT / "share.js").read_text(encoding="utf-8")
@@ -640,7 +640,7 @@ def main():
     for slug, tool in [("mask.html", "mask"), ("diff.html", "diff"), ("jeonse-safety.html", "jeonse-safety"), ("resume-check.html", "resume-check")]:
         body = (ROOT / slug).read_text(encoding="utf-8")
         check('data-share-tool="%s"' % tool in body and "</svg> 공유</button>" in body, "%s: 공유 버튼(data-share-tool=%s)" % (slug, tool))
-        check('<script src="./share.js?v=13" defer></script>' in body, "%s: share.js?v=13 로드" % slug)
+        check('<script src="./share.js?v=14" defer></script>' in body, "%s: share.js?v=14 로드" % slug)
     css_share = (ROOT / "styles.css").read_text(encoding="utf-8")
     check(".share-toast {" in css_share and ".share-btn[hidden]" in css_share and ".share-row" in css_share, "CSS: 공유 버튼·토스트 스타일")
 
@@ -653,8 +653,8 @@ def main():
         body = (ROOT / slug).read_text(encoding="utf-8")
         m = re.search(r'<input[^>]*id="%s"[^>]*>' % iid, body)
         check(m is not None and "value=" not in m.group(0) and "placeholder=" in m.group(0), "%s #%s: 기본 빈 칸·placeholder 유지" % (slug, iid))
-    check("'./core.js?v=13'" in pwa_core and "'./app.js?v=13'" in pwa_core and "'./styles.css?v=13'" in pwa_core and "'./pwa.js?v=13'" in pwa_core,
-          "PWA sw.js: CORE에 core·app·styles·pwa (?v=13) 포함")
+    check("'./core.js?v=14'" in pwa_core and "'./app.js?v=14'" in pwa_core and "'./styles.css?v=14'" in pwa_core and "'./pwa.js?v=14'" in pwa_core,
+          "PWA sw.js: CORE에 core·app·styles·pwa (?v=14) 포함")
     check("const isCode = request.destination === 'style' || request.destination === 'script';" in sw_js and "if (isCode)" in sw_js,
           "PWA sw.js: CSS·JS network-first")
     check("manifest.json" not in sw_js, "PWA sw.js: manifest.json 없음")
@@ -668,7 +668,7 @@ def main():
         check(not ('rel="manifest"' in body or 'apple-mobile-web-app' in body or 'pwa-install-bar' in body),
               "PWA %s: 개별 manifest·설치 바 없음" % pname)
         check('<link rel="apple-touch-icon" href="./apple-touch-icon.png">' in body
-              and '<script src="./pwa.js?v=13" defer></script>' in body, "PWA %s: apple 아이콘·pwa.js?v=13 연결" % pname)
+              and '<script src="./pwa.js?v=14" defer></script>' in body, "PWA %s: apple 아이콘·pwa.js?v=14 연결" % pname)
         check('class="pwa-install-btn" href="https://modudot.com/install"' in body and 'pwaInstallTip' not in body and 'pwaInstallBtn' not in body,
               "PWA %s: 헤더 [↓ 설치] https://modudot.com/install 고정 링크" % pname)
 
